@@ -1,0 +1,595 @@
+{
+  "metadata": {
+    "name": "classical_lookup",
+    "version": "0.1.0",
+    "description": "A lookup database that maps modern normalized physiognomy terms to classical Chinese physiognomy books, sections, matched phrases, and plain-language glosses.",
+    "scope_note": "This database stores term-to-text correspondences and framework matches. It does not validate or endorse claims about health, personality, or destiny.",
+    "books": [
+      {
+        "id": "shen_xiang_quan_bian",
+        "title": "神相全编",
+        "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+      },
+      {
+        "id": "xu_fu_xiang_fa",
+        "title": "许负相法",
+        "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+      },
+      {
+        "id": "yue_bo_dong_zhong_ji",
+        "title": "月波洞中记",
+        "url": "https://ctext.org/wiki.pl?chapter=449378&if=gb&remap=gb"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "modern_term": "面型偏长",
+      "region": "global",
+      "normalization_type": "modern_label",
+      "definition": "脸部纵向比例较明显，面长相对突出。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "三停",
+          "gloss": "古籍常从三停长短与整体比例去观察脸部纵向结构。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "面型匀称",
+      "region": "global",
+      "normalization_type": "modern_label",
+      "definition": "整体比例较平衡，纵横结构较协调。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "三停平等",
+          "gloss": "三停匀称是整体结构协调的经典表达。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "面型偏圆",
+      "region": "global",
+      "normalization_type": "modern_label",
+      "definition": "横向轮廓较收拢，圆感更明显。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "方圆",
+          "gloss": "古籍常用方、圆、隆满等词来描述整体轮廓。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "天庭较宽",
+      "region": "forehead",
+      "normalization_type": "modern_label",
+      "definition": "额头和上庭横向或整体展开感较明显。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "天庭",
+          "gloss": "古籍以天庭统摄额部与上停结构，偏宽属于额部较开阔的整理性标签。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "天庭较窄",
+      "region": "forehead",
+      "normalization_type": "modern_label",
+      "definition": "额头或上庭空间偏收，展开感较弱。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "上停",
+          "gloss": "属于上停或额部空间偏收的现代归纳，不是固定四字原句。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "额部分层清晰",
+      "region": "forehead",
+      "normalization_type": "modern_label",
+      "definition": "额头上中下的结构分段比较明显。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "三停平等",
+          "gloss": "现代把三停分层思想落在额头局部时，常归纳为分层清晰。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "眉距较宽",
+      "region": "brow",
+      "normalization_type": "modern_label",
+      "definition": "双眉之间留白较多，眉头不逼近。",
+      "classical_matches": [
+        {
+          "book_id": "yue_bo_dong_zhong_ji",
+          "section": "相印堂",
+          "match_type": "direct_phrase",
+          "matched_phrase": "印堂阔而平，二眉不相连",
+          "gloss": "对应眉间较开、印堂较阔的直接古文表达。",
+          "url": "https://ctext.org/wiki.pl?chapter=449378&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "眉距较近",
+      "region": "brow",
+      "normalization_type": "modern_label",
+      "definition": "双眉之间间隔较紧，眉头更接近。",
+      "classical_matches": [
+        {
+          "book_id": "yue_bo_dong_zhong_ji",
+          "section": "相印堂",
+          "match_type": "framework_match",
+          "matched_phrase": "二眉不相连",
+          "gloss": "现代常把其反向归纳为眉距较近或印堂较窄。",
+          "url": "https://ctext.org/wiki.pl?chapter=449378&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "眉眼距离较开",
+      "region": "brow",
+      "normalization_type": "modern_label",
+      "definition": "眉与眼之间的纵向距离较大。",
+      "classical_matches": [
+        {
+          "book_id": "yue_bo_dong_zhong_ji",
+          "section": "相印堂 / 相眉 / 相目",
+          "match_type": "framework_match",
+          "matched_phrase": "眉眼相近",
+          "gloss": "古籍常分散讨论眉眼关系，现代把其量化成眉眼距离开或近。",
+          "url": "https://ctext.org/wiki.pl?chapter=449378&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "眉眼距离较近",
+      "region": "brow",
+      "normalization_type": "modern_label",
+      "definition": "眉与眼之间的纵向距离较小。",
+      "classical_matches": [
+        {
+          "book_id": "yue_bo_dong_zhong_ji",
+          "section": "相印堂 / 相眉 / 相目",
+          "match_type": "framework_match",
+          "matched_phrase": "眉眼相近",
+          "gloss": "与古籍中眉眼关系较近的观察框架对应。",
+          "url": "https://ctext.org/wiki.pl?chapter=449378&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "眼距偏宽",
+      "region": "eye",
+      "normalization_type": "modern_label",
+      "definition": "双眼之间距离偏大，眼间留白较多。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相目篇第一",
+          "match_type": "framework_match",
+          "matched_phrase": "相目",
+          "gloss": "古籍多从双目布局、神气与眉间关系整体观察，不一定直接写成现代术语“眼距偏宽”。",
+          "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "眼距偏窄",
+      "region": "eye",
+      "normalization_type": "modern_label",
+      "definition": "双眼之间距离偏小，眼部布局更紧。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相目篇第一",
+          "match_type": "framework_match",
+          "matched_phrase": "相目",
+          "gloss": "可视作现代对目部布局偏紧的归纳性标签。",
+          "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "鼻梁分段明显",
+      "region": "nose",
+      "normalization_type": "modern_label",
+      "definition": "鼻部上中下段层次感较强。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "相鼻",
+          "match_type": "framework_match",
+          "matched_phrase": "山根 / 鼻准",
+          "gloss": "古籍常分别观察山根、鼻梁、鼻准、鼻翼，现代可归纳为分段明显。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "鼻翼较宽",
+      "region": "nose",
+      "normalization_type": "modern_label",
+      "definition": "鼻部下段横向展开较明显。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相鼻篇第二",
+          "match_type": "direct_phrase",
+          "matched_phrase": "鼻相广长",
+          "gloss": "可作为鼻部较宽厚、展开感较强的直接古文参照。",
+          "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "鼻翼较窄",
+      "region": "nose",
+      "normalization_type": "modern_label",
+      "definition": "鼻部下段横向展开较弱，较为收束。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相鼻篇第二",
+          "match_type": "framework_match",
+          "matched_phrase": "鼻相广长",
+          "gloss": "通常作为鼻相宽厚类描述的反向现代归纳。",
+          "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "人中偏长",
+      "region": "mouth",
+      "normalization_type": "modern_label",
+      "definition": "鼻下到上唇的纵向距离较长。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相人中篇第三",
+          "match_type": "framework_match",
+          "matched_phrase": "相人中",
+          "gloss": "古籍专门设有人中条目，现代可按长短归纳。",
+          "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "人中偏短",
+      "region": "mouth",
+      "normalization_type": "modern_label",
+      "definition": "鼻下到上唇的纵向距离较短。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相人中篇第三",
+          "match_type": "direct_phrase",
+          "matched_phrase": "人中短促",
+          "gloss": "这是与现代“人中偏短”最接近的直接古文短语。",
+          "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+        },
+        {
+          "book_id": "yue_bo_dong_zhong_ji",
+          "section": "相人中",
+          "match_type": "framework_match",
+          "matched_phrase": "其小如线",
+          "gloss": "可作为人中较短较收的一类古文参照。",
+          "url": "https://ctext.org/wiki.pl?chapter=449378&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "口形较阔",
+      "region": "mouth",
+      "normalization_type": "modern_label",
+      "definition": "口部横向宽度较明显。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相口篇第六",
+          "match_type": "direct_phrase",
+          "matched_phrase": "口阔舌薄",
+          "gloss": "可作为嘴部横向展开较明显的直接古文参照。",
+          "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "口形较收",
+      "region": "mouth",
+      "normalization_type": "modern_label",
+      "definition": "口部横向宽度较小，整体更紧。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相口篇第六",
+          "match_type": "framework_match",
+          "matched_phrase": "口阔",
+          "gloss": "通常作为阔口类古文的反向现代归纳。",
+          "url": "https://ctext.org/wiki.pl?chapter=897562&if=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "下庭偏长",
+      "region": "chin",
+      "normalization_type": "modern_label",
+      "definition": "鼻下至下巴的下庭占比更突出。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "下停",
+          "gloss": "古籍以三停讨论整脸纵向分布，现代可把下停偏长标准化为下庭偏长。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "下庭偏短",
+      "region": "chin",
+      "normalization_type": "modern_label",
+      "definition": "鼻下至下巴的下庭占比相对较短。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "下停",
+          "gloss": "可视作下停比例相对不足的现代归纳标签。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "地阁偏宽",
+      "region": "chin",
+      "normalization_type": "modern_label",
+      "definition": "下巴与下颌区域横向承托感更明显。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "direct_phrase",
+          "matched_phrase": "地阁为北岳，喜旺方圆隆满",
+          "gloss": "与现代下巴较宽、较满的标签高度接近。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "地阁偏窄",
+      "region": "chin",
+      "normalization_type": "modern_label",
+      "definition": "下巴与下颌区域较收，横向宽度较小。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "方圆隆满",
+          "gloss": "常作为地阁方圆隆满一类表达的反向现代归纳。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "耳部较高",
+      "region": "ear",
+      "normalization_type": "modern_label",
+      "definition": "耳部整体位置相对较高。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相耳篇",
+          "match_type": "framework_match",
+          "matched_phrase": "相耳",
+          "gloss": "古籍常把耳位、耳轮、耳厚等合并观察，现代可先标准化为耳部位置高低。",
+          "url": "https://ctext.org/wiki.pl?if=gb&res=400226"
+        }
+      ]
+    },
+    {
+      "modern_term": "耳部较低",
+      "region": "ear",
+      "normalization_type": "modern_label",
+      "definition": "耳部整体位置相对较低。",
+      "classical_matches": [
+        {
+          "book_id": "xu_fu_xiang_fa",
+          "section": "相耳篇",
+          "match_type": "framework_match",
+          "matched_phrase": "相耳",
+          "gloss": "可作为耳位偏低的一类现代归纳标签。",
+          "url": "https://ctext.org/wiki.pl?if=gb&res=400226"
+        }
+      ]
+    },
+    {
+      "modern_term": "山根较高",
+      "region": "nose",
+      "normalization_type": "modern_label",
+      "definition": "鼻根起点较高，鼻上段纵向起势明显。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "相鼻",
+          "match_type": "framework_match",
+          "matched_phrase": "山根",
+          "gloss": "古籍常单独观察山根，现代可把其高度规范成高低标签。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "山根较低",
+      "region": "nose",
+      "normalization_type": "modern_label",
+      "definition": "鼻根起点较低，鼻上段起势较弱。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "相鼻",
+          "match_type": "framework_match",
+          "matched_phrase": "山根",
+          "gloss": "可作为山根偏低的一类现代标准化标签。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "印堂较宽",
+      "region": "brow",
+      "normalization_type": "modern_label",
+      "definition": "双眉之间区域宽阔，印堂空间较大。",
+      "classical_matches": [
+        {
+          "book_id": "yue_bo_dong_zhong_ji",
+          "section": "相印堂",
+          "match_type": "direct_phrase",
+          "matched_phrase": "印堂阔而平",
+          "gloss": "是印堂较宽这一现代标签最直接的古文参照。",
+          "url": "https://ctext.org/wiki.pl?chapter=449378&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "印堂较窄",
+      "region": "brow",
+      "normalization_type": "modern_label",
+      "definition": "双眉之间区域较收，印堂空间较小。",
+      "classical_matches": [
+        {
+          "book_id": "yue_bo_dong_zhong_ji",
+          "section": "相印堂",
+          "match_type": "framework_match",
+          "matched_phrase": "印堂阔而平",
+          "gloss": "可作为印堂较宽类古文的反向现代归纳。",
+          "url": "https://ctext.org/wiki.pl?chapter=449378&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "法令较深",
+      "region": "mouth",
+      "normalization_type": "modern_label",
+      "definition": "鼻旁至口角的法令纹沟较明显。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "法令",
+          "match_type": "framework_match",
+          "matched_phrase": "法令",
+          "gloss": "古籍常单独谈法令，现代可把纹路深浅标准化为较深或较浅。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "法令较浅",
+      "region": "mouth",
+      "normalization_type": "modern_label",
+      "definition": "法令纹沟不明显，整体较浅。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "法令",
+          "match_type": "framework_match",
+          "matched_phrase": "法令",
+          "gloss": "可作为法令类古文的反向现代整理。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "两腮较宽",
+      "region": "chin",
+      "normalization_type": "modern_label",
+      "definition": "两侧腮部横向展开较明显。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "direct_phrase",
+          "matched_phrase": "地角边腮为末景地府",
+          "gloss": "可作为腮部与地角类观察的经典古文入口。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "两腮较窄",
+      "region": "chin",
+      "normalization_type": "modern_label",
+      "definition": "两侧腮部较收，横向展开较弱。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "五看五岳及三停",
+          "match_type": "framework_match",
+          "matched_phrase": "地角边腮",
+          "gloss": "可作为腮部较收的一类反向现代归纳。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "颧部较高",
+      "region": "cheekbone",
+      "normalization_type": "modern_label",
+      "definition": "颧骨区域较高或视觉突出。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "论颧",
+          "match_type": "framework_match",
+          "matched_phrase": "颧",
+          "gloss": "古籍多单独论颧骨，现代可先标准化为高低或显隐标签。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    },
+    {
+      "modern_term": "颧部较平",
+      "region": "cheekbone",
+      "normalization_type": "modern_label",
+      "definition": "颧骨区域起伏较弱，视觉更平。",
+      "classical_matches": [
+        {
+          "book_id": "shen_xiang_quan_bian",
+          "section": "论颧",
+          "match_type": "framework_match",
+          "matched_phrase": "颧",
+          "gloss": "现代可用较平、较低等标签去对接古籍颧部框架。",
+          "url": "https://ctext.org/wiki.pl?chapter=905153&if=gb&remap=gb"
+        }
+      ]
+    }
+  ]
+}
